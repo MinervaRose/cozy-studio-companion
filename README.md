@@ -16,7 +16,7 @@
 ## Preview
 
 <p align="center">
-  <img src="images/image.png" width="700">
+  <img src="images/image.png" width="550">
 </p>
 
 A cozy desktop workspace companion featuring a chill radio stream, focus timer, and gentle study atmosphere.
