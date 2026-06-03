@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' https: http:; media-src 'self' https: http:; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self' https: http:;">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cozy Studio Companion</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="widget">
+    <div class="drag-zone"></div>
+
+    <nav class="controls">
+      <button id="pinBtn" title="Pin / unpin">📌</button>
+      <button id="minBtn" title="Minimize">–</button>
+      <button id="closeBtn" title="Close">×</button>
+    </nav>
+
+    <section class="window-scene">
+      <div class="moon"></div>
+      <div class="stars">✦ ✧ ✦</div>
+      <img src="assets/desk-scene.svg" class="desk" alt="Cozy studio desk" />
+    </section>
+
+    <section class="title-block">
+      <p>COZY STUDIO SIGNAL</p>
+      <h1>Studio Companion</h1>
+      <span id="moodText">Ready for a gentle focus session.</span>
+    </section>
+
+    <section class="radio-card">
+      <div>
+        <small>CHILL RADIO</small>
+        <strong id="stationName">SomaFM Groove Salad</strong>
+        <span id="streamStatus">Paused</span>
+      </div>
+      <button id="playBtn">▶</button>
+    </section>
+
+    <section class="volume-card">
+      <span>🔊</span>
+      <input id="volumeSlider" type="range" min="0" max="100" value="35" />
+      <small id="volumeValue">35%</small>
+    </section>
+
+    <section class="timer-card">
+      <small>FOCUS TIMER</small>
+      <strong id="timerDisplay">25:00</strong>
+      <div class="timer-buttons">
+        <button id="startTimerBtn">Start</button>
+        <button id="pauseTimerBtn">Pause</button>
+        <button id="resetTimerBtn">Reset</button>
+      </div>
+    </section>
+
+    <section class="session-card">
+      <article><small>SESSION</small><strong id="sessionStatus">Focus</strong></article>
+      <article><small>DONE</small><strong id="sessionCount">0</strong></article>
+    </section>
+
+    <footer>
+      <button id="stationBtn">☕ Switch</button>
+      <span id="footerNote">Electron • SomaFM • Focus</span>
+    </footer>
+
+    <audio id="radioPlayer" preload="none" crossorigin="anonymous"></audio>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

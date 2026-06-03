@@ -1,0 +1,23 @@
+{
+  "name": "cozy-studio-companion",
+  "version": "0.2.0",
+  "description": "A cozy Electron desktop companion with lo-fi/chill radio, focus timer, and gentle studio mood.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "keywords": [
+    "electron",
+    "desktop-widget",
+    "lofi",
+    "focus-timer",
+    "pomodoro",
+    "cozy",
+    "javascript"
+  ],
+  "author": "Sabrina Palis",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^25.0.0"
+  }
+}
